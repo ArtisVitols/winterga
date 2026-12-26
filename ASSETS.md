@@ -40,7 +40,7 @@ Everything the game ships, where it came from and its licence. Nothing comes fro
 | `public/mat/m17_*.ktx2` | crepe georgette surface | Poly Haven, https://polyhaven.com/a/crepe_georgette, by colormass, Rico Cilliers; resized, tone evened out, compressed | CC0 |
 
 `src/data/world.json` holds building footprints (cadastre, CC BY 4.0), tree positions (LGIA, CC0) and the road line (OpenStreetMap, ODbL).
-All other sounds (snow, runners, wind, bumps, echo) are generated in the browser by `src/audio/audio.ts`.
+All other sounds (steps in fresh and trodden snow, runners, howling wind, landings, the dog's breath, sniffing, digging, whining and paws, the child's breath, owl, pond ice, creaking wood, far-off howling) are our own synthesis, made in the browser by `src/audio/synth.ts` and `src/audio/audio.ts`.
 
 ## Code libraries
 three.js (MIT), meshoptimizer (MIT), Basis Universal (Apache-2.0). Tools only: Vite, TypeScript, ESLint, Vitest, Playwright, sharp, gltfpack, ktx2-encoder, Blender, Kokoro, NumPy, SciPy, scikit-image, OpenCV.
