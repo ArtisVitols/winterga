@@ -1,20 +1,26 @@
 <!doctype html>
-<html lang="en">
+<html lang="lv">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<meta name="description" content="A first-person sledding game on a snowy farm at night.">
+<meta name="description" content="Ragavu brauciens naktī pa sniegotu lauku sētu, skatā no paša acīm.">
 <meta name="theme-color" content="#0d1016">
-<link rel="icon" href="data:,">
-<title>The Pond Run</title>
-  <script type="module" crossorigin src="./assets/index-BQcUvt4F.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Cn-xHsII.css">
+<link rel="icon" href="./icon-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Nobrauciens uz dīķi</title>
+  <script type="module" crossorigin src="./assets/index-CH-QvoXY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Ccjhg5Qt.css">
 </head>
 <body>
-<canvas id="view" tabindex="0" aria-label="Game view"></canvas>
+<canvas id="view" tabindex="0" aria-label="Spēles skats"></canvas>
 <div id="hud" aria-hidden="true"></div>
 <div id="touch"><div id="nub" hidden><i></i></div></div>
 <p id="say" role="status"></p>
 <main id="menu"></main>
+<div id="turn" role="dialog" hidden></div>
 </body>
 </html>

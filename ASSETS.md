@@ -17,8 +17,10 @@ Everything the game ships, where it came from and its licence. Nothing comes fro
 | `public/tex/vis_*.webp` | baked lamp shadows | own work, made by the scripts in tools/, baked in Blender | own work |
 | `public/tex/rest.webp` | baked bounced light | own work, made by the scripts in tools/, baked in Blender | own work |
 | `public/snd/bark*.mp3` | dog barks | cut from "Barking of a dog" and "Barking of a dog 2" by Amada44, Wikimedia Commons; filtered and shortened | CC BY-SA 3.0 |
-| `public/snd/mum*.mp3` | mum calling | our own lines, spoken by the Kokoro-82M speech model (voice bf_emma), filtered | Apache-2.0 (model), own work (text) |
-| `public/snd/nb*.mp3` | neighbour shouting | our own lines, spoken by the Kokoro-82M speech model (voice bm_george), filtered | Apache-2.0 (model), own work (text) |
+| `public/icon-*.png` | home screen icon | a picture from the game itself | own work |
+| `public/manifest.webmanifest` | name and icon for the home screen | written for this game | own work |
+| `public/snd/mum*.mp3` | mum calling | our own Latvian lines, spoken by the Kokoro-82M speech model (voice if_sara), filtered | Apache-2.0 (model), own work (text) |
+| `public/snd/nb*.mp3` | neighbour shouting | our own Latvian lines, spoken by the Kokoro-82M speech model (voice im_nicola), filtered | Apache-2.0 (model), own work (text) |
 | `public/basis/basis_transcoder.*` | texture decoder | Basis Universal by Binomial, as shipped with three.js | Apache-2.0 |
 | `public/mat/m0_*.ktx2` | worn plaster wall surface | Poly Haven, https://polyhaven.com/a/worn_plaster_wall, by Dimitrios Savva; resized, tone evened out, compressed | CC0 |
 | `public/mat/m1_*.ktx2` | wood planks grey surface | Poly Haven, https://polyhaven.com/a/wood_planks_grey, by Rob Tuytel; resized, tone evened out, compressed | CC0 |

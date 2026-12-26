@@ -1,18 +1,20 @@
-# The Pond Run
+# Nobrauciens uz dīķi
 
-A first-person sledding game on a snowy farm on a winter night around 1990. Made with three.js.
+Ragavu brauciens naktī pa sniegotu lauku sētu ap 1990. gadu, skatā no paša acīm. Veidots ar three.js.
 
-**Play: https://artisvitols.github.io/winterga/**
+**Spēlēt: https://artisvitols.github.io/winterga/**
 
-| Key | Action |
+| Taustiņš | Darbība |
 |---|---|
-| W A S D | move, steer |
-| Shift | run |
-| Space | jump on sitting |
-| E | jump on belly down |
-| S | brake |
-| R | restart |
+| W A S D | iet, stūrēt |
+| Shift | skriet |
+| Atstarpe | uzlēkt uz ragavām sēdus |
+| E | uzlēkt uz ragavām guļus |
+| S | bremzēt |
+| F | savelt sniega piku, tad to mest |
+| G | glaudīt suni, uz kuru skaties |
+| R | atpakaļ kalna galā |
 
-On a phone, use the left thumb to walk and steer, and the right thumb to look around.
+Telefonā pagriez ekrānu horizontāli. Ar kreiso īkšķi ej un stūrē, ar labo skaties apkārt.
 
-This repository holds the built game. Sources and licences of everything in it are in [ASSETS.md](ASSETS.md) and on the Credits page in the game.
+Šeit ir gatavā spēle. Visu materiālu avoti un licences ir failā [ASSETS.md](ASSETS.md) un spēles sadaļā "Avoti un pateicības".
