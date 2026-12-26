@@ -8,13 +8,14 @@ Everything the game ships, where it came from and its licence. Nothing comes fro
 | `public/data/far.bin` | ground heights further out | same LGIA laser scan | CC0 |
 | `public/data/packed.bin` | where snow is packed | own work, made by the scripts in tools/; roads follow OpenStreetMap | ODbL (© OpenStreetMap contributors) |
 | `public/data/ice.bin` | where there is ice | own work, made by the scripts in tools/; pond follows OpenStreetMap | ODbL (© OpenStreetMap contributors) |
-| `public/data/farm.bin` | buildings, vehicles, yard objects | own work, made by the scripts in tools/; footprints from the State Land Service of Latvia cadastre, heights and roof shapes from the LGIA scan; facades invented | CC BY 4.0 (cadastre outlines), CC0 (scan), own work (models) |
+| `public/data/farm.bin` | buildings, vehicles, yard objects | own work, made by the scripts in tools/, modelled after own photos; footprints from the State Land Service of Latvia cadastre, heights and roof shapes from the LGIA scan; sides not in the photos invented | CC BY 4.0 (cadastre outlines), CC0 (scan), own work (models) |
 | `public/data/trees.bin` | tree models and positions | own work, made by the scripts in tools/; positions and heights from the LGIA scan | CC0 (positions), own work (models) |
 | `public/data/dyn.bin` | hands, sled, legs, dog, people, snowball | own work, made by the scripts in tools/, sculpted from signed distance shapes | own work |
 | `public/mat/twigs.ktx2` | twigs and spruce boughs | own work, made by the scripts in tools/ | own work |
 | `public/tex/snow_*.webp` | snow surface detail | own work, made by the scripts in tools/ | own work |
 | `public/tex/cover.webp` | ploughed, trodden and icy areas | own work, made by the scripts in tools/; roads follow OpenStreetMap | ODbL (© OpenStreetMap contributors) |
 | `public/tex/vis_*.webp` | baked lamp shadows | own work, made by the scripts in tools/, baked in Blender | own work |
+| `public/tex/contact.webp` | darkening of the snow under things | own work, made by the scripts in tools/ | own work |
 | `public/tex/rest.webp` | baked bounced light | own work, made by the scripts in tools/, baked in Blender | own work |
 | `public/snd/bark*.mp3` | dog barks | cut from "Barking of a dog" and "Barking of a dog 2" by Amada44, Wikimedia Commons; filtered and shortened | CC BY-SA 3.0 |
 | `public/icon-*.png` | home screen icon | a picture from the game itself | own work |
