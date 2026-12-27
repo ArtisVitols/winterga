@@ -1,6 +1,6 @@
 # Nobrauciens uz dīķi
 
-Ragavu brauciens naktī pa sniegotu lauku sētu ap 1990. gadu, skatā no paša acīm. Veidots ar three.js.
+Ragavu brauciens naktī pa sniegotu lauku sētu, skatā no paša acīm. Veidots ar three.js.
 
 **Spēlēt: https://artisvitols.github.io/winterga/**
 
@@ -17,4 +17,4 @@ Ragavu brauciens naktī pa sniegotu lauku sētu ap 1990. gadu, skatā no paša a
 
 Telefonā pagriez ekrānu horizontāli. Ar kreiso īkšķi ej un stūrē, ar labo skaties apkārt.
 
-Šeit ir gatavā spēle. Visu materiālu avoti un licences ir failā [ASSETS.md](ASSETS.md) un spēles sadaļā "Avoti un pateicības".
+Šeit ir gatavā spēle. Visu materiālu avoti un licences ir failā [ASSETS.md](ASSETS.md).
