@@ -12,7 +12,7 @@ Ragavu brauciens naktī pa sniegotu lauku sētu, skatā no paša acīm. Veidots 
 | E | uzlēkt uz ragavām guļus |
 | S | bremzēt |
 | F | savelt sniega piku, tad to mest |
-| G | glaudīt suni, uz kuru skaties |
+| G | glaudīt suni vai govi, uz kuru skaties |
 | R | atpakaļ kalna galā |
 
 Telefonā pagriez ekrānu horizontāli. Ar kreiso īkšķi ej un stūrē, ar labo skaties apkārt.
